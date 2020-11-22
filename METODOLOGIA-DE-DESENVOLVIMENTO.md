@@ -1,0 +1,15 @@
+Este tópico apresentará quais as boas práticas/atividades serão adotadas para o desenvolvimento do MVP da ToDoList Diretoria. A flexibilidade será o carro chefe para o processo de desenvolvimento, fazendo-se uso de uma metodologia única que se adapte às necessidades do usuário e disponibilize um produto/software inovador e inteligente.
+
+A proposta do gerenciamento de desenvolvimento é de direcionar o time para evitar erros, reduzir os prazos, alinhar os processos conforme as metas vão sendo definidas e avaliar as ações tomadas no fim de cada etapa para decidir em quais cenários se adaptam melhor cada processo.
+
+Para ficar atento a problemas, gargalos operacionais e pontos que necessitam de melhorias constantemente se fará como prática a análise de métricas por meio de indicadores de desempenho, desta forma também ficará evidente como o time está trabalhando, diversos parâmetros de performance serão criados para que se possa avaliar o número de erros no código fonte, frequência com que esses erros ocorrem e o desempenho da equipe quanto aos prazos.
+
+Pensando na escolha de uma metodologia de desenvolvimento mais adequada, fez-se um mapeamento dos riscos, dos indicadores, dos objetivos, das funcionalidades básicas, dos padrões de segurança e dos padrões de controle. Pela característica da aplicação, optou-se por adotar a metodologia ágil Extreme Programming (XP), que é específica para desenvolvimento de software e recomendada para os sistemas cujos requisitos estão sujeitos a mudanças.  
+
+A equipe irá levar em consideração as práticas propostas pelo XP, como planejamento das releases, história do usuário, planning poker, desenvolvimento dirigido por testes (TDD), integração contínua, usando a ferramenta Jenkins, e métricas de gerenciamento do projeto. O objetivo é ter ciclos curtos de desenvolvimento, com a equipe engajada na entrega e teste das funcionalidades. Como o desenvolvimento das funcionalidades são independentes, a equipe vai implementá-las simultaneamente.
+
+O método XP prevê a elaboração das histórias de usuários, escritas em cartões, que ficarão expostas nos quadros de gerenciamento. Para cada história, a equipe indicará o peso de cada uma (story points), por meio de planning poker. Ao final, será definida a quantidade de stories points que cada um consegue implementar por iteração, cujo prazo proposto inicialmente é de uma semana.
+
+Para gerenciar as atividades e melhor distribuir as rotinas dentro do time, iremos utilizar uma ferramenta chamada Redmine, através dela é possível criar as tarefas e atribuir aos responsáveis no projeto, podendo-se acompanhar facilmente o desempenho e produtividade dos profissionais nas entregas de cada etapa, isso irá causar impacto positivo e possibilitar ações quando detectado problemas nos resultados. 
+
+Desta forma, pretendemos obter uma rotina de gerenciamento de desenvolvimento de software mais rápida e prática, será possível criar um software bem estruturado por meio de testes direcionados com uma estrutura correta para o uso ao qual será feito.
