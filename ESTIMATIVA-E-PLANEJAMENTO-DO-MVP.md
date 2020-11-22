@@ -1,0 +1,14 @@
+Neste tópico será apresentado um recorte das principais características da aplicação a serem trabalhadas e entregues como produto inicial aos usuários. Detalharemos o plano de desenvolvimento do Produto Mínimo Viável (MVP) e a estimativa de entrega.
+
+A proposta do ToDoList Diretoria é oferecer uma opção atrativa para rastreamento das tarefas que devem ser realizadas em um determinado espaço de tempo, de forma a engajar e manter o usuário na aplicação. Para tanto, utilizaremos a gamificação na lista de tarefas, com sistema de pontuação por atividades realizadas e, ao final, premiação com badges para compartilhamento em redes sociais. Dessa forma, os usuários não esquecerão de fazer as suas atividades e, ainda, terão mais incentivo para realizar aquelas que, até então, pareciam impossíveis de serem concluídas.   
+Para o MVP, o sistema de gamificação estará funcionando em seu formato inicial: ao cadastrar uma tarefa, o usuário deverá indicar a categoria e prioridade. Esses dois campos determinarão o tipo de badge (por categoria) e o valor a ser pontuado (prioridade). A cada tarefa realizada, o usuário acumulará pontos e, ao atingir um determinado valor, será premiado com um badge.
+
+O produto inicial estará com as funcionalidades propostas no tópico dos requisitos do sistema implementadas, a lembrar: realizar login no sistema, com a opção de realizá-lo com as credenciais de redes sociais; gerenciar tarefas, categorias, redes sociais e badges. Para o gerenciamento do projeto, a equipe usará os métodos ágeis Scrum e Kanban, com algumas técnicas propostas pelo Extreme Programming (XP) para desenvolvimento da aplicação. 
+
+Na reunião de abertura, a equipe transformará os requisitos em histórias do usuário para, assim, avaliar a necessidade de dividi-las em tarefas menores, determinar o peso de cada uma, por meio da técnica planning poker, prevista no método XP, e o tempo para executá-las. A equipe determinará a prioridade de cada história para formação do backlog do produto. Também serão divididos os papéis que cada membro desempenhará no decorrer da sprint, conforme está descrito no tópico seguinte. 
+
+A expectativa é que a equipe termine a reunião com os artefatos para gerenciamento do projeto prontos: backlogs do produto e da sprint, time-box e os quadros de burndown, Scrum e Kanban.
+
+A proposta inicial é que, a cada semana, a equipe entregue uma funcionalidade do sistema já testada. Para a implementação e testes da gamificação, a expectativa de duração é de duas semanas, sendo a única sprint quinzenal. O aumento do tempo da sprint se deve à complexidade do sistema de premiação, com suas características singulares e alta probabilidade de ocorrerem mudanças. 
+Dessa forma, a expectativa é que a aplicação esteja pronta para uso dos usuários beta em dois meses. No próximo tópico, serão detalhados os métodos de gestão de pessoas que serão adotados para o desenvolvimento da aplicação. 
+
