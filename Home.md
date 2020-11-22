@@ -8,4 +8,7 @@
 ###     1.5 - [Gestão de Riscos](https://github.com/NadjaneSantos/ToDoList/wiki/GEST%C3%83O-DE-RISCOS)
 ###     1.6 - [Gestão de Qualidade do Produto](https://github.com/NadjaneSantos/ToDoList/wiki/GEST%C3%83O-DA-QUALIDADE-DO-PRODUTO)
 ###     1.7 - [Gestão da Entrega do Produto](https://github.com/NadjaneSantos/ToDoList/wiki/GEST%C3%83O-DA-ENTREGA-DO-PRODUTO)
-###  
+
+***
+
+### ⚙️ [Documento completo](https://github.com/NadjaneSantos/ToDoList/blob/main/DocumentoToDoListDiretoria.docx)
