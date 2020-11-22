@@ -11,4 +11,4 @@
 
 ***
 
-### ⚙️ [Documento completo](https://github.com/NadjaneSantos/ToDoList/blob/main/DocumentoToDoListDiretoria.docx)
+### ⚙️ [Documento completo](https://github.com/NadjaneSantos/ToDoList/blob/main/DocumentoToDoListDiretoria.pdf)
